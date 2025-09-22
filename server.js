@@ -7,8 +7,8 @@ const port = process.env.PORT || 3000;
 // Serve static files from the dist directory
 app.use(express.static(path.join(__dirname, 'dist')));
 
-// Handle React Router (return `index.html` for all non-API routes)
-app.get('/*', (req, res) => {
+// Handle all routes by serving the index.html file (for React Router)
+app.use((req, res) => {
   res.sendFile(path.join(__dirname, 'dist', 'index.html'));
 });
 
