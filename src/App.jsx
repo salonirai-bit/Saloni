@@ -1,54 +1,41 @@
 import React from 'react'
-import InsightCard from './InsightCard'
+import TicTacToe from './TicTacToe'
 import './App.css'
 
 function App() {
-  const handleAccept = () => {
-    console.log('Accept clicked');
-  };
-
-  const handleEdit = () => {
-    console.log('Edit clicked');
-  };
-
-  const handleDismiss = () => {
-    console.log('Dismiss clicked');
-  };
-
   return (
     <div className="App">
-      <div className="min-h-screen bg-gray-100 py-12 px-4">
-        <div className="max-w-2xl mx-auto">
-          <h1 className="text-3xl font-bold text-gray-900 mb-8 text-center font-sf-pro">
-            Insight Card Component
-          </h1>
-          <div className="flex justify-center">
-            <InsightCard
-              title="Update Next Step"
-              content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla eget nisi velit. Ut auctor interdum ipsum, in euismod purus sagittis non. Donec eget felis libero. Integer et ante quis odio sollicitudin cursus non sit amet nunc. Suspendisse euismod sapien eu purus."
-              rationale="Laura H expressed interest in seeing successful implementations. Send a curated set of case studies and a thank-you message for her time."
-              date="11/30/2024"
-              onAccept={handleAccept}
-              onEdit={handleEdit}
-              onDismiss={handleDismiss}
-            />
+      <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 py-12 px-4">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <h1 className="text-6xl font-bold text-amber-900 mb-4" style={{
+              textShadow: '4px 4px 0px rgba(146, 64, 14, 0.3)',
+              fontFamily: 'Georgia, serif'
+            }}>
+              Vintage Games Arcade
+            </h1>
+            <div className="w-48 h-2 bg-amber-700 mx-auto rounded-full mb-6"></div>
+            <p className="text-xl text-amber-800 font-semibold">
+              Step back in time and enjoy classic games with a nostalgic twist
+            </p>
           </div>
           
-          <div className="mt-12 bg-white rounded-lg shadow-md p-6">
-            <h2 className="text-xl font-semibold mb-4 font-sf-pro">Component Usage</h2>
-            <pre className="bg-gray-100 p-4 rounded-md overflow-x-auto text-sm">
-{`import InsightCard from './InsightCard'
-
-<InsightCard
-  title="Update Next Step"
-  content="Your insight content here..."
-  rationale="Explanation of the reasoning..."
-  date="11/30/2024"
-  onAccept={() => console.log('Accept')}
-  onEdit={() => console.log('Edit')}
-  onDismiss={() => console.log('Dismiss')}
-/>`}
-            </pre>
+          <div className="flex justify-center">
+            <TicTacToe />
+          </div>
+          
+          <div className="mt-12 text-center">
+            <div className="bg-amber-100 border-4 border-amber-800 rounded-2xl p-8 max-w-2xl mx-auto shadow-xl">
+              <h2 className="text-2xl font-bold text-amber-900 mb-4" style={{ fontFamily: 'Georgia, serif' }}>
+                How to Play
+              </h2>
+              <div className="text-amber-800 space-y-2">
+                <p>• Players take turns placing X's and O's on the 3×3 grid</p>
+                <p>• First player to get three in a row (horizontal, vertical, or diagonal) wins!</p>
+                <p>• If all squares are filled without a winner, it's a draw</p>
+                <p>• Click "New Game" to start fresh or "Reset All" to clear scores</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
