@@ -1,10 +1,20 @@
-const placeholderAvatar = "data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='16' cy='16' r='16' fill='%236366f1'/%3E%3Ctext x='16' y='20' text-anchor='middle' fill='white' font-size='14' font-weight='600'%3ES%3C/text%3E%3C/svg%3E";
+const imgAvatar = "http://localhost:3845/assets/bbcd7844c0cda5cbf86d19ff21f2a291f5db111c.png";
+const imgIcon = "http://localhost:3845/assets/f9f9ea6611dac02e033f1a3eb13e578a48ff1e8e.svg";
+const imgDown = "http://localhost:3845/assets/41b95fb1399982e86b9630a0e4346f9c0ae2c0d6.svg";
+const imgSearch = "http://localhost:3845/assets/c2085f026de3fb0bca19cddac7e156241cc06d47.svg";
+const imgEinstein = "http://localhost:3845/assets/cbaec055d42bbbf0be6057ffd29b6bf03a3ead20.svg";
+const imgAdd = "http://localhost:3845/assets/bee632487740455c26bf89871e0da6c44e6d4fc2.svg";
+const imgNew = "http://localhost:3845/assets/e854053ef664d4b872e3ee65530279bb46b56a04.svg";
+const imgTrailhead = "http://localhost:3845/assets/79df33c70939a35deee5bc8f2e3b84411b227765.svg";
+const imgQuestion = "http://localhost:3845/assets/41227e75f084eb6e4dcce1e49e0aeca48058d781.svg";
+const imgSetup = "http://localhost:3845/assets/0752eaefd057e8acbb9097ca548dd445dd083382.svg";
+const imgNotification = "http://localhost:3845/assets/bcc52940206e97c572f58798624119ecc840221b.svg";
 
 function Logo() {
   return (
     <div className="flex items-center px-1 py-0 relative size-full">
       <div className="h-10 relative shrink-0 w-15 flex items-center">
-        <div className="text-2xl font-bold text-blue-600">Salesforce</div>
+        <img alt="Salesforce" className="block max-w-none size-full" src={imgIcon} />
       </div>
     </div>
   );
@@ -23,16 +33,12 @@ export default function GlobalHeader() {
             <p className="leading-4.5 whitespace-pre">All</p>
           </div>
           <div className="relative shrink-0 size-4 ml-2">
-            <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-              <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
-            </svg>
+            <img alt="dropdown" className="block max-w-none size-full" src={imgDown} />
           </div>
         </div>
         <div className="bg-white flex gap-2 items-start pb-1.5 pt-2 px-2 relative rounded-br rounded-tr shrink-0 w-87.5 border border-l-0 border-gray-300">
           <div className="relative shrink-0 size-4">
-            <svg className="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
+            <img alt="search" className="block max-w-none size-full" src={imgSearch} />
           </div>
           <div className="text-xs h-4.5 text-gray-500 relative shrink-0 w-26.5">
             <p>Search Salesforce</p>
@@ -45,9 +51,7 @@ export default function GlobalHeader() {
         <div className="flex items-center justify-center relative rounded-full shrink-0">
           <div className="flex gap-2.5 items-center justify-center overflow-clip relative rounded-full shrink-0 size-6.5 hover:bg-gray-100 p-1">
             <div className="relative shrink-0 size-6">
-              <svg className="w-6 h-6 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-              </svg>
+              <img alt="Einstein" className="block max-w-none size-full" src={imgEinstein} />
             </div>
           </div>
         </div>
@@ -80,35 +84,25 @@ export default function GlobalHeader() {
 
         {/* Header Icons */}
         <div className="relative shrink-0 size-6 hover:bg-gray-100 p-1 rounded cursor-pointer">
-          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-            <path fillRule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clipRule="evenodd" />
-          </svg>
+          <img alt="New" className="block max-w-none size-full" src={imgNew} />
         </div>
         <div className="relative shrink-0 size-6 hover:bg-gray-100 p-1 rounded cursor-pointer">
-          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
+          <img alt="Trailhead" className="block max-w-none size-full" src={imgTrailhead} />
         </div>
         <div className="relative shrink-0 size-6 hover:bg-gray-100 p-1 rounded cursor-pointer">
-          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-            <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" clipRule="evenodd" />
-          </svg>
+          <img alt="Question" className="block max-w-none size-full" src={imgQuestion} />
         </div>
         <div className="relative shrink-0 size-6 hover:bg-gray-100 p-1 rounded cursor-pointer">
-          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-            <path fillRule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clipRule="evenodd" />
-          </svg>
+          <img alt="Setup" className="block max-w-none size-full" src={imgSetup} />
         </div>
         <div className="relative shrink-0 size-6 hover:bg-gray-100 p-1 rounded cursor-pointer">
-          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M10 2L3 7v11a2 2 0 002 2h10a2 2 0 002-2V7l-7-5z"/>
-          </svg>
+          <img alt="Notification" className="block max-w-none size-full" src={imgNotification} />
         </div>
 
         {/* Avatar */}
         <div 
           className="bg-center bg-cover bg-no-repeat rounded-full shrink-0 size-8 cursor-pointer hover:ring-2 hover:ring-blue-300" 
-          style={{ backgroundImage: `url('${placeholderAvatar}')` }} 
+          style={{ backgroundImage: `url('${imgAvatar}')` }} 
         />
       </div>
     </div>

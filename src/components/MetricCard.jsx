@@ -1,3 +1,5 @@
+const imgDown = "http://localhost:3845/assets/d764cc8109a50ebe09f120bd53e3230b143dd7ab.svg";
+
 export default function MetricCard({ 
   title = "Revenue Closed",
   value = "$4M", 
@@ -25,9 +27,7 @@ export default function MetricCard({
           <div className="bg-white relative rounded-full shrink-0 size-6">
             <div className="flex items-center justify-center overflow-clip relative size-6">
               <div className="relative shrink-0 size-3.5">
-                <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
-                </svg>
+                <img alt="dropdown" className="block max-w-none size-full" src={imgDown} />
               </div>
             </div>
             <div className="absolute border border-[#5c5c5c] inset-0 pointer-events-none rounded-full" />

@@ -1,28 +1,38 @@
+const imgUp = "http://localhost:3845/assets/71a72d78eb9097c50422cde02c8f03680119646c.svg";
+const imgEducation = "http://localhost:3845/assets/2750b8a51fab2605e2feff706e33958ccc0e6a88.svg";
+const imgMarketing = "http://localhost:3845/assets/a3a279c04456c63bd4839817058812e3a629c736.svg";
+const imgSparkles = "http://localhost:3845/assets/0d4b2c913aa01995758b3c49624379d77989fe3a.svg";
+const imgMic = "http://localhost:3845/assets/f8dbb6552d6366149eafa20d603c6ac4c2bfc92d.svg";
+
 export default function SpotlightSection() {
   const spotlightCards = [
     {
       title: "Loyalty Programs",
       description: "Strengthen partner relationships and drive growth with a clear, rewarding loyalty program.",
       iconColor: "#fe9339",
-      iconBg: "#fe9339"
+      iconBg: "#fe9339",
+      iconImg: imgEducation
     },
     {
       title: "Partner Marketing Budget",
       description: "Effortlessly plan, allocate, track, and approve your MDF budgets in real-time.",
       iconColor: "#1b96ff",
-      iconBg: "#1b96ff"
+      iconBg: "#1b96ff",
+      iconImg: imgMarketing
     },
     {
       title: "Joint Business Plans",
       description: "Campaign ROI trending below benchmark with high CPL.",
       iconColor: "#fe9339",
-      iconBg: "#fe9339"
+      iconBg: "#fe9339",
+      iconImg: imgEducation
     },
     {
       title: "Referral Management",
       description: "Grow your business with a referral program that's simple to manage.",
       iconColor: "#1b96ff",
-      iconBg: "#1b96ff"
+      iconBg: "#1b96ff",
+      iconImg: imgMarketing
     }
   ];
 
@@ -34,9 +44,7 @@ export default function SpotlightSection() {
           <div className="flex items-center justify-center relative shrink-0">
             <div className="flex-none rotate-180">
               <div className="relative size-4">
-                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clipRule="evenodd" />
-                </svg>
+                <img alt="up arrow" className="block max-w-none size-full" src={imgUp} />
               </div>
             </div>
           </div>
@@ -67,7 +75,7 @@ export default function SpotlightSection() {
                     style={{ backgroundColor: card.iconBg }}
                   >
                     <div className="absolute inset-2 flex items-center justify-center">
-                      <div className="w-4 h-4 rounded bg-white opacity-80"></div>
+                      <img alt={card.title} className="block max-w-none w-4 h-4" src={card.iconImg} />
                     </div>
                   </div>
                 </div>
@@ -90,9 +98,7 @@ export default function SpotlightSection() {
       {/* AI Prompt */}
       <div className="absolute bg-white bottom-[-157px] flex gap-3 items-center left-1/2 overflow-clip pl-3.5 pr-1 py-1 rounded-1.5 shadow-lg translate-x-[-50%] w-125">
         <div className="overflow-clip relative shrink-0 size-5">
-          <svg className="w-5 h-5 text-blue-500" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-          </svg>
+          <img alt="sparkles" className="block max-w-none size-full" src={imgSparkles} />
         </div>
         <div className="flex items-center relative shrink-0">
           <div className="flex flex-col font-normal justify-center text-[#444444] text-[15px] text-nowrap tracking-[-0.012px] relative shrink-0">
@@ -106,9 +112,7 @@ export default function SpotlightSection() {
         </div>
         <div className="flex gap-2.5 items-center justify-center px-4 py-2 relative rounded shrink-0">
           <div className="overflow-clip relative shrink-0 size-4">
-            <svg className="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-            </svg>
+            <img alt="microphone" className="block max-w-none size-full" src={imgMic} />
           </div>
         </div>
       </div>
